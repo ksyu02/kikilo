@@ -1,0 +1,141 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+input, button {
+    padding: 10px 15px;
+    margin: 5px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+button {
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#filter-all, #filter-selected {
+    background-color: #2196F3;
+    margin-top: 10px;
+}
+
+#filter-all:hover, #filter-selected:hover {
+    background-color: #0b7dda;
+}
+
+#filter-selected {
+    background-color: #ff9800;
+}
+
+#filter-selected:hover {
+    background-color: #e68a00;
+}
+
+#user-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.user-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    margin: 10px 0;
+    background-color: white;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    transition: all 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.user-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}
+
+.user-item.selected {
+    background-color: #e3f2fd;
+    border-color: #2196F3;
+}
+
+.user-name {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+}
+
+.user-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-edit {
+    background-color: #ffc107 !important;
+}
+
+.btn-edit:hover {
+    background-color: #e0a800 !important;
+}
+
+.btn-delete {
+    background-color: #dc3545 !important;
+}
+
+.btn-delete:hover {
+    background-color: #c82333 !important;
+}
+
+.empty-hint {
+    text-align: center;
+    color: #999;
+    font-style: italic;
+    padding: 30px;
+    font-size: 18px;
+    background-color: white;
+    border-radius: 8px;
+    border: 2px dashed #ddd;
+}
+
+[contenteditable="true"] {
+    background-color: #fff9c4;
+    padding: 5px 10px;
+    border: 2px solid #2196F3;
+    border-radius: 5px;
+    outline: none;
+    min-width: 200px;
+}
+
+/* Анимации */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.user-item {
+    animation: fadeIn 0.3s ease;
+}
